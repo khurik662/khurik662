@@ -1,8 +1,10 @@
 # khurik662
 
-I build software for small businesses in Uzbekistan: a till and stock system that runs offline in gaming clubs, and a phone-first builder for celebration invitations. On the side I make video tools and computer vision experiments.
+I build software for local businesses: tills and stock systems, a 3D banquet table builder, and digital invitations. On the side I make video tools, Telegram bots and computer vision experiments.
 
 [Portfolio (3D gallery)](https://khurik662.github.io) · [Repositories](https://github.com/khurik662?tab=repositories)
+
+Most of the code is in private repositories, so this page shows what each project does.
 
 ## Now building
 
@@ -35,7 +37,40 @@ A customer builds an invitation on their phone and shares one link with the gues
 **Stack:** TypeScript, React 19, Vite, Node.js, Fastify, node:sqlite, node:test (more than 2,600 tests).\
 **Status:** opening soon at [etaklif.online](https://etaklif.online). Source is private.
 
-## Selected projects
+## Software for local businesses
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://navbatsiz.app"><img src="assets/navbatsiz.jpg" alt="Navbatsiz app: order status, menu and payment screens"></a>
+      <br><b><a href="https://navbatsiz.app">Navbatsiz</a></b>
+      <br>Order food without the queue: order ahead and collect by number, or scan the QR code on the table. Live in the <a href="https://apps.apple.com/uz/app/navbatsiz/id6840022818">App Store</a> and on the <a href="https://navbatsiz.app">web</a>.
+      <br><sub>Team project · Django · Next.js · Expo · private code</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/dasturxon.jpg" alt="Dasturxon: a banquet table with dishes in 3D and the list of dishes beside it">
+      <br><b>Dasturxon</b>
+      <br>3D banquet table builder for restaurants. The manager sets the table with the client on a tablet, dishes find their places, and the client gets a link to view it.
+      <br><sub>TypeScript · Next.js · Three.js · PostgreSQL · private code</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/boutique.jpg" alt="Boutique owner page: sales, cash and card totals of two stores">
+      <br><b>Boutique</b>
+      <br>Till, stock and shifts for a chain of clothing stores. Barcode sales on a tablet, blind cash counts, an append-only journal, and Telegram messages for the owner.
+      <br><sub>TypeScript · Next.js · PostgreSQL · private code</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/coworking.jpg" alt="Coworking CRM: guests inside now, their time and bill">
+      <br><b>Coworking CRM</b>
+      <br>Seats, meeting rooms, passes, bookings and a till for coworking spaces. Shows who is inside and what each guest owes. In development.
+      <br><sub>TypeScript · Fastify · SQLite · React · private code</sub>
+    </td>
+  </tr>
+</table>
+
+## Video tools, web and computer vision
 
 <table>
   <tr>
@@ -80,11 +115,61 @@ A customer builds an invitation on their phone and shares one link with the gues
       <br><sub>JavaScript · Three.js</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/pinch-of-mystery.jpg" alt="Pinch of Mystery home page with recipe search">
+      <br><b>Pinch of Mystery</b>
+      <br>Recipe site in English, Uzbek and Russian: search by the ingredients you have, reviews with stars, and an admin page.
+      <br><sub>JavaScript · Firebase · private code</sub>
+    </td>
+    <td width="50%"></td>
+  </tr>
 </table>
+
+## Telegram bots
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/english-exercises-bot.jpg" alt="Chat with the English Exercises Bot: a question, the score and an explanation">
+      <br><b>English Exercises Bot</b>
+      <br>Five kinds of exercises by level, points, streaks and badges. Teachers upload new tasks from Excel.
+      <br><sub>Python · python-telegram-bot · SQLite · private code</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/grammar-bot.jpg" alt="Grammar Bot web dashboard with users and test results">
+      <br><b>Grammar Bot</b>
+      <br>English grammar tests with AI-generated questions, a leaderboard and a web dashboard for the teacher.
+      <br><sub>Python · Claude API · Flask · SQLite · private code</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/navigate-bot.jpg" alt="Chat with Navigate Bot: registration by class code and assignments">
+      <br><b>Navigate Bot</b>
+      <br>Students join by class code and see their assignments and progress. Early version.
+      <br><sub>Python · aiogram · SQLite · private code</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/siut-bot.jpg" alt="Chat with SIUT Bot: role choice, main menu and course catalog">
+      <br><b>SIUT Bot</b>
+      <br>University assistant: course catalog, events, alerts, campus map and common questions. Study project.
+      <br><sub>Python · python-telegram-bot · SQLite · private code</sub>
+    </td>
+  </tr>
+</table>
+
+<sub>Screenshots use made-up demo data. The bot chats are drawn from the bots' real replies.</sub>
+
+## Earlier work
+
+- **Online TV:** team study project, a Java desktop app for watching films, with a SQL database.
+- **Django Products:** a small product list, my first Django app.
+- **Study exercises:** HTML pages, Java and Swing, Python notebooks and a first iOS app.
 
 ## Tech
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## How I work
 
