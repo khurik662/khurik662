@@ -115,15 +115,6 @@ A customer builds an invitation on their phone and shares one link with the gues
       <br><sub>JavaScript · Three.js</sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/pinch-of-mystery.jpg" alt="Pinch of Mystery home page with recipe search">
-      <br><b>Pinch of Mystery</b>
-      <br>Recipe site in English, Uzbek and Russian: search by the ingredients you have, reviews with stars, and an admin page.
-      <br><sub>JavaScript · Firebase · private code</sub>
-    </td>
-    <td width="50%"></td>
-  </tr>
 </table>
 
 ## Telegram bots
